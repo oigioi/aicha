@@ -1,0 +1,4 @@
+- [ ] Fix fragment container ID in `MainActivity.java`
+- [ ] Uncomment and fix initial fragment loading in `MainActivity.java`
+- [ ] Complete `BottomNavigationView` listener logic for all fragments
+- [ ] Verify build and functionality
